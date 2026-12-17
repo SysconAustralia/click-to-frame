@@ -12,7 +12,7 @@ Click-to-Frame is our own photo tool, made by [Syscon Australia](https://syscona
 
 ## What it does
 
-- **Logo on everything:** add a logo once, or just type a brand name, and it appears on a billboard, phone, laptop, bus stop, tote bag, T-shirt, mug (wrapped round its curve), notebook, wall clock and posters, ready to save one by one or as a ZIP.
+- **Click-to-Brand (your logo on everything):** add a logo once, or just type a brand name, and it appears on a billboard, phone, laptop, bus stop, tote bag, T-shirt, mug (wrapped round its curve), notebook, wall clock and posters, ready to save one by one or as a ZIP.
 - **Add words:** words on any photo in one of 8 open-licence fonts or your own font file, in any colour; an outline is added by itself when the words would be hard to read.
 - **Strips and Grid:** a photo cut into strips, each in its own look (black and white, halftone, glitch, heatmap…), or seen through a honeycomb of hexagons.
 - **Frame:** tap a painting, a TV screen, a window or a sign, and drop your own picture inside it. People standing in front stay in front, and you can drag the corners to match the angle.
@@ -54,7 +54,7 @@ In apps that support MCP Apps (such as Claude), the tool appears inside the chat
 
 | Tool | What it does |
 |---|---|
-| `put_logo_on_mockups` | Logo on everything. `scenes` (billboard, phone, laptop, bus-shelter, tote, tshirt, mug, notebook, clock, poster-wall, frame-wall); or `brand_name` with `font`, `colour`, `style` (plain, stack, sticker), `accent` and `shirt_colour` when there is no logo file. |
+| `put_logo_on_mockups` | Click-to-Brand. `scenes` (billboard, phone, laptop, bus-shelter, tote, tshirt, mug, notebook, clock, poster-wall, frame-wall); or `brand_name` with `font`, `colour`, `style` (plain, stack, sticker), `accent` and `shirt_colour` when there is no logo file. |
 | `add_text_to_photo` | Words on a photo: `text`, `font` (anton, bebas, montserrat, playfair, marker, pacifico, lobster, caveat), `colour`, `position`, `size`, optional starter `photo`. |
 | `open_click_to_frame` | `mode` frame (a picture inside a painting, screen, window or sign) or cutout (a transparent PNG); optional starter `photo` with its spot already picked. |
 | `open_photo_strips` | Effect strips: `count`, `direction`, `looks`, `shape`, `white_lines`. |

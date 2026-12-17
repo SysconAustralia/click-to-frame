@@ -22,7 +22,7 @@ Base: `https://tools.sysconaustralia.com.au`
 
 | Want | Link | User adds |
 |---|---|---|
-| Logo on mock-ups | `/brand.html?scenes=billboard,phone,laptop,bus-shelter,tote,tshirt,mug,notebook,clock,poster-wall,frame-wall` (any subset, in order; the mug wraps the design round its curve) | "Add your logo or design" (a see-through PNG sits centred; a full picture fills the surface). "Save all (ZIP)" saves every mock-up. |
+| Click-to-Brand (logo on mock-ups) | `/brand.html?scenes=billboard,phone,laptop,bus-shelter,tote,tshirt,mug,notebook,clock,poster-wall,frame-wall` (any subset, in order; the mug wraps the design round its curve) | "Add your logo or design" (a see-through PNG sits centred; a full picture fills the surface). "Save all (ZIP)" saves every mock-up. |
 | Brand name, no logo | `/brand.html?name=GOOD%20VIBES%20ONLY&font=anton&colour=ffde28&style=stack&shirt=141414` | Nothing; the name is already on every mock-up as a designed print. |
 | Words on a photo | `/?tool=text&text=Grand%20Opening&font=anton&colour=ffde28&pos=top&size=1.2` (`%0A` = new line) | "Choose a photo". Tapping the photo puts the words there (drag to fine-tune); the left panel has the words box, font buttons, colour dots and Smaller/Bigger. "Save picture", or "Words only (PNG)" for the lettering alone. (`/text.html` takes the same settings.) |
 | A picture inside a painting, screen, window or sign | `/?tool=frame`, then one click in the middle of the surface, then "Use this frame" | "Choose a photo", then the picture to put inside. |
