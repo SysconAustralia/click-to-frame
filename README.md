@@ -54,7 +54,7 @@ In apps that support MCP Apps (such as Claude), the tool appears inside the chat
 
 | Tool | What it does |
 |---|---|
-| `put_logo_on_mockups` | Logo on everything. `scenes` (billboard, phone, laptop, bus-shelter, tote, tshirt, poster-wall, frame-wall); or `brand_name` with `font` and `colour` when there is no logo file. |
+| `put_logo_on_mockups` | Logo on everything. `scenes` (billboard, phone, laptop, bus-shelter, tote, tshirt, poster-wall, frame-wall); or `brand_name` with `font`, `colour`, `style` (plain, stack, sticker), `accent` and `shirt_colour` when there is no logo file. |
 | `add_text_to_photo` | Words on a photo: `text`, `font` (anton, bebas, montserrat, playfair, marker, pacifico, lobster, caveat), `colour`, `position`, `size`, optional starter `photo`. |
 | `open_click_to_frame` | `mode` frame (a picture inside a painting, screen, window or sign) or cutout (a transparent PNG); optional starter `photo` with its spot already picked. |
 | `open_photo_strips` | Effect strips: `count`, `direction`, `looks`, `shape`, `white_lines`. |
