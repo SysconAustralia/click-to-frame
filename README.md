@@ -2,7 +2,7 @@
 
 # Click-to-Frame
 
-**Put any picture inside a painting, screen or window in a photo, or cut objects out. Runs on-device.**
+**Free photo tools your AI assistant can drive: your logo or brand name on mock-ups, words on photos, pictures inside a painting or screen, cut-outs, effect strips and honeycomb grids. Runs on-device.**
 
 [![Click-to-Frame MCP connector](https://glama.ai/mcp/connectors/au.com.sysconaustralia/click-to-frame/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.sysconaustralia/click-to-frame)
 
@@ -12,6 +12,9 @@ Click-to-Frame is our own photo tool, made by [Syscon Australia](https://syscona
 
 ## What it does
 
+- **Logo on everything:** add a logo once, or just type a brand name, and it appears on a billboard, phone, laptop, bus stop, tote bag, T-shirt and posters, ready to save one by one or as a ZIP.
+- **Add words:** words on any photo in one of 8 open-licence fonts or your own font file, in any colour; an outline is added by itself when the words would be hard to read.
+- **Strips and Grid:** a photo cut into strips, each in its own look (black and white, halftone, glitch, heatmap…), or seen through a honeycomb of hexagons.
 - **Frame:** tap a painting, a TV screen, a window or a sign, and drop your own picture inside it. People standing in front stay in front, and you can drag the corners to match the angle.
 - **Cut-out:** tap any object and save it as a transparent PNG.
 - **Private:** the AI that finds the frame runs in your own browser. Your photos are never uploaded.
@@ -28,7 +31,14 @@ Connector address (remote MCP server, Streamable HTTP, no sign-in):
 https://tools.sysconaustralia.com.au/mcp
 ```
 
-Then ask: **"Open Click-to-Frame"**.
+Then ask in plain words, for example:
+
+- "Put my logo on a billboard and a tote bag."
+- "I don't have a logo yet. Show 'Sunny Bakery' in a friendly red script on a T-shirt and a shop poster."
+- "Write GRAND OPENING in bold yellow across the top of my photo."
+- "Cut the sneakers out of this photo." · "Make my photo into 4 glitch and black-and-white strips."
+
+Each tool opens inside the chat **already set up** from what you asked: you only add your own photo or logo, and save.
 
 | App | How to add it |
 |---|---|
@@ -44,7 +54,14 @@ In apps that support MCP Apps (such as Claude), the tool appears inside the chat
 
 | Tool | What it does |
 |---|---|
-| `open_click_to_frame` | Opens the interactive Click-to-Frame tool. Optional `task`: a short note of what you want to do, shown in the tool. Read-only; it returns no image, because the editing happens on your device. |
+| `put_logo_on_mockups` | Logo on everything. `scenes` (billboard, phone, laptop, bus-shelter, tote, tshirt, poster-wall, frame-wall); or `brand_name` with `font` and `colour` when there is no logo file. |
+| `add_text_to_photo` | Words on a photo: `text`, `font` (anton, bebas, montserrat, playfair, marker, pacifico, lobster, caveat), `colour`, `position`, `size`, optional starter `photo`. |
+| `open_click_to_frame` | `mode` frame (a picture inside a painting, screen, window or sign) or cutout (a transparent PNG); optional starter `photo` with its spot already picked. |
+| `open_photo_strips` | Effect strips: `count`, `direction`, `looks`, `shape`, `white_lines`. |
+| `open_honeycomb_grid` | Honeycomb grid: `cell_size`, `gap`, `gap_colour`, `see_through`, `mix_look`, `mix_share`. |
+| `request_feature` | Sends us a short request, in plain words, for something the tools can't do yet. Only sent after you agree; no photos or personal details. |
+
+The editing tools are read-only and return no image, because the work happens on your device. Every tool result also carries a web link that opens the same tool already set up, for apps that can't show it inside the chat or for a browser agent such as Claude in Chrome. The full list of web-address settings is in [SKILL.md](SKILL.md) and on [tools.sysconaustralia.com.au/llms.txt](https://tools.sysconaustralia.com.au/llms.txt).
 
 ## Listings
 
@@ -53,7 +70,7 @@ In apps that support MCP Apps (such as Claude), the tool appears inside the chat
 
 ## Privacy, terms and help
 
-- [Privacy policy](https://tools.sysconaustralia.com.au/privacy): your photos never leave your device; the connector does not store what you type.
+- [Privacy policy](https://tools.sysconaustralia.com.au/privacy): your photos never leave your device. The connector stores only feature requests you agree to send (the words, the app's name and the country). If an AI agent drives the site in your browser, its screenshots go to that AI company under your own agreement with them.
 - [Terms of use](https://tools.sysconaustralia.com.au/terms)
 - [Help and support](https://tools.sysconaustralia.com.au/support): analytics@sysconaustralia.com.au
 
