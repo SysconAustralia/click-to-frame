@@ -1,0 +1,21 @@
+{
+  "name": "click-to-frame",
+  "version": "0.4.1",
+  "description": "Free photo tools Claude can drive by link: logo or brand name on mock-ups, words on photos, pictures in frames, cut-outs, background removal, effect strips and honeycomb grids. Runs on the user's device; photos are never uploaded.",
+  "author": {
+    "name": "Syscon Australia",
+    "url": "https://sysconaustralia.com.au"
+  },
+  "homepage": "https://tools.sysconaustralia.com.au",
+  "repository": "https://github.com/SysconAustralia/click-to-frame",
+  "keywords": [
+    "photo",
+    "mockup",
+    "logo",
+    "background-remover",
+    "text-on-photo",
+    "frames",
+    "cut-out",
+    "mcp"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "click-to-frame": {
+      "type": "http",
+      "url": "https://tools.sysconaustralia.com.au/mcp"
+    }
+  }
+}
