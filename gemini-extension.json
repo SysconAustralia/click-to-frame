@@ -1,0 +1,11 @@
+{
+  "name": "click-to-frame",
+  "version": "0.4.1",
+  "description": "Free photo tools an AI agent can drive by link: logo or brand name on mock-ups, words on photos, pictures in frames, cut-outs, background removal, effect strips and honeycomb grids. Runs on the user's device.",
+  "mcpServers": {
+    "click-to-frame": {
+      "httpUrl": "https://tools.sysconaustralia.com.au/mcp"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
