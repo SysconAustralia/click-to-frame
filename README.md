@@ -23,6 +23,10 @@ Click-to-Frame is our own photo tool, made by [Syscon Australia](https://syscona
 |---|---|---|
 | ![Picking the painting](images/1-pick.png) | ![The painting picked as a frame](images/2-frame.png) | ![A portrait placed in the frame](images/3-filled.png) |
 
+| Your logo on everything | Background gone | Erase anyone |
+|---|---|---|
+| ![A brand name on a billboard, phone, laptop, bus stop, tote, T-shirt, mug and notebook](images/4-brand.png) | ![The background taken away from a photo of a florist](images/5-bg-gone.png) | ![A person erased from a photo and the background filled in](images/6-erase.png) |
+
 ## Connect it to your AI assistant
 
 Connector address (remote MCP server, Streamable HTTP, no sign-in):
