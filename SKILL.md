@@ -1,6 +1,6 @@
 ---
 name: click-to-frame
-description: Make brand mock-ups, words-on-photo pictures, picture-in-a-frame photos, cut-outs, background-free pictures, erased people or objects, effect strips and honeycomb grids with Click-to-Frame, Syscon Australia's free tools at tools.sysconaustralia.com.au, set up by web address so the user only adds their own photo or logo. Use when someone wants their logo or brand name on products, text on a photo, a picture placed inside a painting, screen or sign, an object cut out, a background removed, a person or thing erased, or a strips or hexagon look.
+description: Make brand mock-ups, words-on-photo pictures, picture-in-a-frame photos, cut-outs, background-free pictures, effect strips and honeycomb grids with Click-to-Frame, Syscon Australia's free tools at tools.sysconaustralia.com.au, set up by web address so the user only adds their own photo or logo. Use when someone wants their logo or brand name on products, text on a photo, a picture placed inside a painting, screen or sign, an object cut out, a background removed, or a strips or hexagon look.
 ---
 
 # Click-to-Frame: free photo tools, driven by web address
@@ -28,7 +28,6 @@ Base: `https://tools.sysconaustralia.com.au`
 | A picture inside a painting, screen, window or sign | `/?tool=frame`, then one click in the middle of the surface, then "Use this frame" | "Choose a photo", then the picture to put inside. |
 | Cut an object out | `/?tool=cutout`, then one click on the object | "Choose a photo"; "Save cut-out (PNG)". |
 | Remove the background | `/?tool=bg` (no click: the main subject is found by itself; a click on another object picks that instead) | "Choose a photo"; "Save cut-out (PNG)". |
-| Erase a person or object | `/?tool=fg` (the main subject is found and erased, the background painted back in; a click picks another thing) | "Choose a photo"; "Save picture (JPG)". Best when the thing is not most of the photo; big ones leave a smudgy fill. |
 | Effect strips | `/?tool=strips&count=4&dir=slant&looks=bw,real,glitch,halftone&shape=square&lines=8` | "New photo". |
 | Honeycomb grid | `/?tool=grid&cell=60&gap=6&gap_colour=ffc928&clear=1&mix=halftone&mix_share=40` | "New photo". |
 

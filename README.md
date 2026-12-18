@@ -23,9 +23,9 @@ Click-to-Frame is our own photo tool, made by [Syscon Australia](https://syscona
 |---|---|---|
 | ![Picking the painting](images/1-pick.png) | ![The painting picked as a frame](images/2-frame.png) | ![A portrait placed in the frame](images/3-filled.png) |
 
-| Your logo on everything | Background gone | Erase anyone |
-|---|---|---|
-| ![A brand name on a billboard, phone, laptop, bus stop, tote, T-shirt, mug and notebook](images/4-brand.png) | ![The background taken away from a photo of a florist](images/5-bg-gone.png) | ![A person erased from a photo and the background filled in](images/6-erase.png) |
+| Your logo on everything | Background gone |
+|---|---|
+| ![A brand name on a billboard, phone, laptop, bus stop, tote, T-shirt, mug and notebook](images/4-brand.png) | ![The background taken away from a photo of a florist](images/5-bg-gone.png) |
 
 ## Connect it to your AI assistant
 
@@ -62,7 +62,6 @@ The tool opens in a new browser tab, so it works the same in every app. A browse
 | `add_text_to_photo` | Words on a photo: `text`, `font` (anton, bebas, montserrat, playfair, marker, pacifico, lobster, caveat), `colour`, `position`, `size`, optional starter `photo`. |
 | `open_click_to_frame` | `mode` frame (a picture inside a painting, screen, window or sign) or cutout (a transparent PNG); optional starter `photo` with its spot already picked. |
 | `remove_background` | Background remover: the main subject is found by itself and saved as a PNG with the background gone. |
-| `remove_main_subject` | Foreground remover: erases a person or object and paints the background back in; tap another thing if it picked the wrong one. |
 | `open_photo_strips` | Effect strips: `count`, `direction`, `looks`, `shape`, `white_lines`. |
 | `open_honeycomb_grid` | Honeycomb grid: `cell_size`, `gap`, `gap_colour`, `see_through`, `mix_look`, `mix_share`. |
 | `request_feature` | Sends us a short request, in plain words, for something the tools can't do yet. Only sent after you agree; no photos or personal details. |
