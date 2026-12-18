@@ -63,6 +63,15 @@ In apps that support MCP Apps (such as Claude), the tool appears inside the chat
 
 The editing tools are read-only and return no image, because the work happens on your device. Every tool result also carries a web link that opens the same tool already set up, for apps that can't show it inside the chat or for a browser agent such as Claude in Chrome. The full list of web-address settings is in [SKILL.md](SKILL.md) and on [tools.sysconaustralia.com.au/llms.txt](https://tools.sysconaustralia.com.au/llms.txt).
 
+## Use it as a skill (for AI agents)
+
+Two ways for an AI agent to use these tools:
+
+- **Add the connector** (above): the tools open inside the chat, already set up.
+- **Load [SKILL.md](SKILL.md) as a skill** (Claude Code, Claude in Chrome and other agents that read skills): it tells the agent which web address opens each tool already set up and which buttons to press, so it can drive [tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au) in a browser.
+
+Machine-readable discovery: the MCP server card is at [tools.sysconaustralia.com.au/.well-known/mcp.json](https://tools.sysconaustralia.com.au/.well-known/mcp.json), and a plain-text guide for language models is at [llms.txt](https://tools.sysconaustralia.com.au/llms.txt).
+
 ## Listings
 
 - Official MCP Registry: `au.com.sysconaustralia/click-to-frame`
