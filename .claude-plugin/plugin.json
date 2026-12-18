@@ -8,6 +8,7 @@
   },
   "homepage": "https://tools.sysconaustralia.com.au",
   "repository": "https://github.com/SysconAustralia/click-to-frame",
+  "license": "MIT",
   "keywords": [
     "photo",
     "mockup",

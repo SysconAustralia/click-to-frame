@@ -99,3 +99,7 @@ Machine-readable discovery: the MCP server card is at [tools.sysconaustralia.com
 Screenshot photos from Pexels: museum photo by beyzaa, portrait by alameen.ng.
 
 The app's source code is not published here; this page describes the hosted tool and connector.
+
+## Licence
+
+The files in this repository (this page, the skill, and the plugin and connector settings) are under the [MIT licence](LICENSE). The tools themselves are free to use at [tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au).
