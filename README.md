@@ -70,6 +70,14 @@ Two ways for an AI agent to use these tools:
 - **Add the connector** (above): each tool gives a link that opens it already set up.
 - **Load [SKILL.md](SKILL.md) as a skill** (Claude Code, Claude in Chrome and other agents that read skills): it tells the agent which web address opens each tool already set up and which buttons to press, so it can drive [tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au) in a browser.
 
+### Bonus skill: fresh-start (save tokens in long chats)
+
+[skills/fresh-start](skills/fresh-start/SKILL.md) is a free skill from our own working method. Every step of a chat re-reads the whole history, so a long chat gets more expensive with every step. When a chat passes about 150k tokens, the skill writes a short hand-over note and continues the work in a new session titled **Carry on 1**, then **Carry on 2**, **3** and so on.
+
+Each new session then runs an [optimizer](skills/fresh-start/OPTIMIZER.md) built as a perceptual control (PCT) loop. It compares the token count and note size with their targets, nudges any other long chat to carry on the same way, and tunes [weighted lessons](skills/fresh-start/weights.json): helpful lessons gain weight, and unhelpful ones rest but are never deleted. One loop's output feeds the next, so the loops nest down the chain.
+
+In our tests, carrying a chat forward cut the tokens re-read per step by **44–63%** (from 228k–320k to 117k–128k) with the same work carrying on. The numbers are in [TOKENS.md](skills/fresh-start/TOKENS.md). They come from four carry-forwards, so treat them as our results, not a guarantee.
+
 Machine-readable discovery: the MCP server card is at [tools.sysconaustralia.com.au/.well-known/mcp.json](https://tools.sysconaustralia.com.au/.well-known/mcp.json), and a plain-text guide for language models is at [llms.txt](https://tools.sysconaustralia.com.au/llms.txt).
 
 ## Listings
