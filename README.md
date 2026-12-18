@@ -61,6 +61,8 @@ The tool opens in a new browser tab, so it works the same in every app. A browse
 | `put_logo_on_mockups` | Click-to-Brand. `scenes` (billboard, phone, laptop, bus-shelter, tote, tshirt, mug, notebook, clock, poster-wall, frame-wall); or `brand_name` with `font`, `colour`, `style` (plain, stack, sticker), `accent` and `shirt_colour` when there is no logo file. |
 | `add_text_to_photo` | Words on a photo: `text`, `font` (anton, bebas, montserrat, playfair, marker, pacifico, lobster, caveat), `colour`, `position`, `size`, optional starter `photo`. |
 | `open_click_to_frame` | `mode` frame (a picture inside a painting, screen, window or sign) or cutout (a transparent PNG); optional starter `photo` with its spot already picked. |
+| `remove_background` | Background remover: the main subject is found by itself and saved as a PNG with the background gone. |
+| `remove_main_subject` | Foreground remover: erases a person or object and paints the background back in; tap another thing if it picked the wrong one. |
 | `open_photo_strips` | Effect strips: `count`, `direction`, `looks`, `shape`, `white_lines`. |
 | `open_honeycomb_grid` | Honeycomb grid: `cell_size`, `gap`, `gap_colour`, `see_through`, `mix_look`, `mix_share`. |
 | `request_feature` | Sends us a short request, in plain words, for something the tools can't do yet. Only sent after you agree; no photos or personal details. |
