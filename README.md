@@ -1,4 +1,4 @@
-<p align="center"><a href="https://sysconaustralia.com.au"><img src="images/syscon-logo.png" alt="Syscon Australia" width="140"></a></p>
+<p align="center"><img src="images/click-to-frame-icon.png" alt="Click-to-Frame" width="120"> &nbsp; <a href="https://sysconaustralia.com.au"><img src="images/syscon-logo.png" alt="Syscon Australia" width="120"></a></p>
 
 # Click-to-Frame
 
@@ -6,7 +6,7 @@
 
 [![Click-to-Frame MCP connector](https://glama.ai/mcp/connectors/au.com.sysconaustralia/click-to-frame/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.sysconaustralia/click-to-frame)
 
-Click-to-Frame is our own photo tool, made by [Syscon Australia](https://sysconaustralia.com.au). Use it in your browser at **[tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au)**, or connect it to your AI assistant with the remote MCP server below and it opens right inside the chat.
+Click-to-Frame is our own photo tool, made by [Syscon Australia](https://sysconaustralia.com.au). Use it in your browser at **[tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au)**, or connect it to your AI assistant with the remote MCP server below and it hands you a link that opens the tool already set up.
 
 ![Click-to-Frame with a portrait placed inside a museum painting](images/3-filled.png)
 
@@ -38,7 +38,7 @@ Then ask in plain words, for example:
 - "Write GRAND OPENING in bold yellow across the top of my photo."
 - "Cut the sneakers out of this photo." · "Make my photo into 4 glitch and black-and-white strips."
 
-Each tool opens inside the chat **already set up** from what you asked: you only add your own photo or logo, and save.
+Each tool gives you a link that opens it in your browser **already set up** from what you asked: you only add your own photo or logo, and save.
 
 | App | How to add it |
 |---|---|
@@ -48,7 +48,7 @@ Each tool opens inside the chat **already set up** from what you asked: you only
 | **Grok** | grok.com/connectors → New Connector → Custom → paste the address |
 | **Cursor, VS Code and other `mcp.json` clients** | `{ "mcpServers": { "click-to-frame": { "url": "https://tools.sysconaustralia.com.au/mcp" } } }` |
 
-In apps that support MCP Apps (such as Claude), the tool appears inside the chat. Elsewhere you get a link that opens it in a new tab.
+The tool opens in a new browser tab, so it works the same in every app. A browser agent such as Claude in Chrome can open the link and do the steps for you.
 
 ### Tools
 
@@ -61,13 +61,13 @@ In apps that support MCP Apps (such as Claude), the tool appears inside the chat
 | `open_honeycomb_grid` | Honeycomb grid: `cell_size`, `gap`, `gap_colour`, `see_through`, `mix_look`, `mix_share`. |
 | `request_feature` | Sends us a short request, in plain words, for something the tools can't do yet. Only sent after you agree; no photos or personal details. |
 
-The editing tools are read-only and return no image, because the work happens on your device. Every tool result also carries a web link that opens the same tool already set up, for apps that can't show it inside the chat or for a browser agent such as Claude in Chrome. The full list of web-address settings is in [SKILL.md](SKILL.md) and on [tools.sysconaustralia.com.au/llms.txt](https://tools.sysconaustralia.com.au/llms.txt).
+The editing tools are read-only and return no image, because the work happens on your device. Every tool result is a web link that opens the tool already set up, in any browser or for a browser agent such as Claude in Chrome. The full list of web-address settings is in [SKILL.md](SKILL.md) and on [tools.sysconaustralia.com.au/llms.txt](https://tools.sysconaustralia.com.au/llms.txt).
 
 ## Use it as a skill (for AI agents)
 
 Two ways for an AI agent to use these tools:
 
-- **Add the connector** (above): the tools open inside the chat, already set up.
+- **Add the connector** (above): each tool gives a link that opens it already set up.
 - **Load [SKILL.md](SKILL.md) as a skill** (Claude Code, Claude in Chrome and other agents that read skills): it tells the agent which web address opens each tool already set up and which buttons to press, so it can drive [tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au) in a browser.
 
 Machine-readable discovery: the MCP server card is at [tools.sysconaustralia.com.au/.well-known/mcp.json](https://tools.sysconaustralia.com.au/.well-known/mcp.json), and a plain-text guide for language models is at [llms.txt](https://tools.sysconaustralia.com.au/llms.txt).

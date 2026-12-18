@@ -7,7 +7,7 @@ description: Make brand mock-ups, words-on-photo pictures, picture-in-a-frame ph
 
 [tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au) is a free site by Syscon Australia. Its main page has a rail of 7 tools down the left (Frame, Cut-out, Strips, Grid, BG remover, FG remover, Text), the open tool's settings and Save buttons in the left panel, the picture in the middle, and finished ideas and starter photos on the right. When no photo is open, the middle also offers a free picture search (Unsplash and Pixabay photos, and public-domain museum art). Every tool runs in the user's own browser: photos and logos are never uploaded. Every tool opens **already set up from its web address**, so you choose the settings and the user's only steps are adding their own file and saving.
 
-With the connector (`https://tools.sysconaustralia.com.au/mcp`), call its tools instead: they take the same settings and open the tool inside the chat. Without it, give the user the link, or open it yourself if you drive a browser.
+With the connector (`https://tools.sysconaustralia.com.au/mcp`), call its tools instead: they take the same settings and return a link that opens the tool already set up. Without it, give the user the link, or open it yourself if you drive a browser.
 
 ## Steps
 

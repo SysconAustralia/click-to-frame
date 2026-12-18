@@ -3,18 +3,18 @@
   "name": "au.com.sysconaustralia/click-to-frame",
   "title": "Click-to-Frame",
   "description": "Brand mock-ups, words on photos, frames, cut-outs, effect strips and grids. Runs on-device.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "websiteUrl": "https://tools.sysconaustralia.com.au",
   "icons": [
     {
-      "src": "https://tools.sysconaustralia.com.au/brand/syscon-logo-512.png",
+      "src": "https://tools.sysconaustralia.com.au/brand/ctf-icon-512.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
       ]
     },
     {
-      "src": "https://tools.sysconaustralia.com.au/brand/syscon-logo-128.png",
+      "src": "https://tools.sysconaustralia.com.au/brand/ctf-icon-128.png",
       "mimeType": "image/png",
       "sizes": [
         "128x128"
