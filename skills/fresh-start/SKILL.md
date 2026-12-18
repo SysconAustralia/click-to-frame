@@ -27,3 +27,5 @@ Session tools named here (`get_usage`, `start_session`, `set_session_title`, `li
 - **New kind of work, no skill yet:** after the job, write a small one (steps, checks, gotchas found) and add it to your list.
 - **Learn back.** After each job, the agent writes what it learned into the skill it used, plus a line in that skill's log. The next fresh agent starts from the improved file.
 - **Weighted, never deleted.** Each SKILL.md stays under about 900 words. Lessons carry weights (`OPTIMIZER.md`, a perceptual control loop). What helps gains weight. What changes nothing loses weight and rests: it is kept, and it comes back if its problem returns.
+
+**Any skill can join:** [ADOPT.md](ADOPT.md) shows how to give a skill its own weights, log and targets, so it tunes itself after every job.

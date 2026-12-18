@@ -74,7 +74,7 @@ Two ways for an AI agent to use these tools:
 
 [skills/fresh-start](skills/fresh-start/SKILL.md) is a free skill from our own working method. Every step of a chat re-reads the whole history, so a long chat gets more expensive with every step. When a chat passes about 150k tokens, the skill writes a short hand-over note and continues the work in a new session titled **Carry on 1**, then **Carry on 2**, **3** and so on.
 
-Each new session then runs an [optimizer](skills/fresh-start/OPTIMIZER.md) built as a perceptual control (PCT) loop. It compares the token count and note size with their targets, nudges any other long chat to carry on the same way, and tunes [weighted lessons](skills/fresh-start/weights.json): helpful lessons gain weight, and unhelpful ones rest but are never deleted. One loop's output feeds the next, so the loops nest down the chain.
+Each new session then runs an [optimizer](skills/fresh-start/OPTIMIZER.md) built as a perceptual control (PCT) loop. It compares the token count and note size with their targets, nudges any other long chat to carry on the same way, and tunes [weighted lessons](skills/fresh-start/weights.json): helpful lessons gain weight, and unhelpful ones rest but are never deleted. One loop's output feeds the next, so the loops nest down the chain. Any other skill can take on the same loop: [ADOPT.md](skills/fresh-start/ADOPT.md) explains how.
 
 In our tests, carrying a chat forward cut the tokens re-read per step by **44–63%** (from 228k–320k to 117k–128k) with the same work carrying on. The numbers are in [TOKENS.md](skills/fresh-start/TOKENS.md). They come from four carry-forwards, so treat them as our results, not a guarantee.
 
