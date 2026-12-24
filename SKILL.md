@@ -1,11 +1,11 @@
 ---
 name: click-to-frame
-description: Make brand mock-ups, words-on-photo pictures, picture-in-a-frame photos, cut-outs, background-free pictures, effect strips and honeycomb grids with Click-to-Frame, Syscon Australia's free tools at tools.sysconaustralia.com.au, set up by web address so the user only adds their own photo or logo. Use when someone wants their logo or brand name on products, text on a photo, a picture placed inside a painting, screen or sign, an object cut out, a background removed, or a strips or hexagon look.
+description: Make printable flashcards, visual communication cards (talk, sequence and matching), greeting cards, invitations and social graphics, plus brand mock-ups, words on photos, picture-in-a-frame photos, cut-outs, background-free pictures, effect strips and honeycomb grids with Click-to-Frame, Syscon Australia's free tools at tools.sysconaustralia.com.au, set up by web address. Use when someone wants flashcards or picture cards to print, a birthday or other greeting card, their logo or brand name on products, text on a photo, a picture inside a painting or screen, an object cut out or a background removed.
 ---
 
-# Click-to-Frame: free photo tools, driven by web address
+# Click-to-Frame: free card and photo tools, driven by web address
 
-[tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au) is a free site by Syscon Australia. Its main page has a rail of 7 tools down the left (Frame, Cut-out, Strips, Grid, BG remover, FG remover, Text), the open tool's settings and Save buttons in the left panel, the picture in the middle, and finished ideas and starter photos on the right. When no photo is open, the middle also offers a free picture search (Unsplash and Pixabay photos, and public-domain museum art). Every tool runs in the user's own browser: photos and logos are never uploaded. Every tool opens **already set up from its web address**, so you choose the settings and the user's only steps are adding their own file and saving.
+[tools.sysconaustralia.com.au](https://tools.sysconaustralia.com.au) is a free site by Syscon Australia. It makes flashcards, visual cards and greeting cards, and has photo tools (Frame, Cut-out, Strips, Grid, BG remover, Text). Every tool runs in the user's own browser: photos and logos are never uploaded. Every tool opens **already set up from its web address**, so you choose the settings and the user's only steps are adding their own file and saving.
 
 With the connector (`https://tools.sysconaustralia.com.au/mcp`), call its tools instead: they take the same settings and return a link that opens the tool already set up. Without it, give the user the link, or open it yourself if you drive a browser.
 
@@ -22,6 +22,9 @@ Base: `https://tools.sysconaustralia.com.au`
 
 | Want | Link | User adds |
 |---|---|---|
+| Flashcards | `/?make=flashcards&words=apple%7Ccat%7Cdog`, or `&topic=animals&n=10` (animals, food, clothes, transport, feelings, school); `&pics=photos&about=football` for photos on a subject | Nothing; tap a card to change it. Print, or save as a PDF. |
+| Visual cards | `/?make=visual&set=talk&words=help%7Cstop%7Cdrink`; `&set=steps&topic=washing-hands`; `&set=match&words=cup%7Cshoes%7Cball`; `label=on` or `off` | Nothing; tap a card to change it. |
+| Greeting card | `/card?o=christmas&lk=frame&fr=gold&h=Merry%20Christmas`; every setting is in the skill map at `/skills.md` | Nothing, or "Swap in your own photo"; then "Save picture". |
 | Click-to-Brand (logo on mock-ups) | `/brand.html?scenes=billboard,phone,laptop,bus-shelter,tote,tshirt,mug,notebook,clock,poster-wall,frame-wall` (any subset, in order; the mug wraps the design round its curve) | "Add your logo or design" (a see-through PNG sits centred; a full picture fills the surface). "Save all (ZIP)" saves every mock-up. |
 | Brand name, no logo | `/brand.html?name=GOOD%20VIBES%20ONLY&font=anton&colour=ffde28&style=stack&shirt=141414` | Nothing; the name is already on every mock-up as a designed print. |
 | Words on a photo | `/?tool=text&text=Grand%20Opening&font=anton&colour=ffde28&pos=top&size=1.2` (`%0A` = new line) | "Choose a photo". Tapping the photo puts the words there (drag to fine-tune); the left panel has the words box, font buttons, colour dots and Smaller/Bigger. "Save picture", or "Words only (PNG)" for the lettering alone. (`/text.html` takes the same settings.) |
@@ -40,8 +43,8 @@ Settings:
 - **Starter photos**, to show a result before the user adds their own (`&photo=<id>`):
   - frame scenes, opened with the surface already picked: billboard, phone, laptop, bus-shelter, tote, tshirt, poster-wall, frame-wall, museum, window;
   - cut-out and background-removal examples: sneakers, orange-cup, barista, serum, florist, skincare, puppy;
-  - effect and eraser photos: fashion, neon, orange-outfit, dog-dark.
-- **Fix-ups** when an AI pick is off (Frame, Cut-out, BG, FG): "Pick less" / "Pick more", "＋ Add a bit" / "－ Take a bit out" then a tap on the photo, or "Erase" with a brush and "Undo".
+  - effect photos: fashion, neon, orange-outfit, dog-dark.
+- **Fix-ups** when an AI pick is off (Frame, Cut-out, BG): "Pick less" / "Pick more", "＋ Add a bit" / "－ Take a bit out" then a tap on the photo, or "Erase" with a brush and "Undo".
 
 ## Privacy, said accurately
 

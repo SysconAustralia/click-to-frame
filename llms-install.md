@@ -19,4 +19,8 @@ Add this to the client's MCP settings:
 - Gemini CLI: `gemini extensions install https://github.com/SysconAustralia/click-to-frame`
 - Clients without HTTP transport: `npx mcp-remote https://tools.sysconaustralia.com.au/mcp`
 
-Tools: add_text_to_photo, put_logo_on_mockups, open_click_to_frame, remove_background, open_photo_strips, open_honeycomb_grid, request_feature. Each returns a link that opens the tool already set up; the user adds their own photo and saves. Every option is also settable by web address: https://tools.sysconaustralia.com.au/llms.txt
+<!-- tool-names:start -->
+Tools: make_learning_cards, make_card, put_logo_on_mockups, add_text_to_photo, remove_background, open_click_to_frame, open_photo_strips, open_honeycomb_grid, request_feature.
+<!-- tool-names:end -->
+
+Each tool returns a link that opens the cards or the tool already set up. Every option can also be set by web address: https://tools.sysconaustralia.com.au/llms.txt

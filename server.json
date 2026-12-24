@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "au.com.sysconaustralia/click-to-frame",
   "title": "Click-to-Frame",
-  "description": "Brand mock-ups, words on photos, background remover, frames, cut-outs, strips and grids. On-device.",
-  "version": "0.4.1",
+  "description": "Printable flashcards, visual cards and greeting cards, plus photo and logo tools. No sign-in.",
+  "version": "0.6.1",
   "websiteUrl": "https://tools.sysconaustralia.com.au",
   "icons": [
     {

@@ -1,7 +1,7 @@
 {
   "name": "click-to-frame",
-  "version": "0.4.1",
-  "description": "Free photo tools Claude can drive by link: logo or brand name on mock-ups, words on photos, pictures in frames, cut-outs, background removal, effect strips and honeycomb grids. Runs on the user's device; photos are never uploaded.",
+  "version": "0.6.1",
+  "description": "Printable flashcards, visual cards and greeting cards from a plain request, plus logo mock-ups, words on photos, a background remover, cut-outs, frames, strips and honeycomb grids. Photos stay on the user's device.",
   "author": {
     "name": "Syscon Australia",
     "url": "https://sysconaustralia.com.au"
@@ -10,9 +10,14 @@
   "repository": "https://github.com/SysconAustralia/click-to-frame",
   "license": "MIT",
   "keywords": [
-    "photo",
-    "mockup",
+    "flashcards",
+    "printable-flashcards",
+    "visual-cards",
+    "greeting-cards",
+    "birthday-card",
+    "teachers",
     "logo",
+    "mockup",
     "background-remover",
     "text-on-photo",
     "frames",
